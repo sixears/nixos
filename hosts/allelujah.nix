@@ -27,6 +27,7 @@ in
                 lib.importNixesNoArgs ../overlays;
           }
         ] ++
+MJP XXX Er Sholudn't this be framework?  Check the settings
         (import ../hardware/lenovo-carbon-x1-g12.nix {
           inherit system bash-header hlib;
           hostname     = "allelujah";
