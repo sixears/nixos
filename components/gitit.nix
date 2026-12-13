@@ -1,8 +1,6 @@
 { config, lib, pkgs, ... }:
 
 let
-  # r2020_09_25=import /nix/var/nixpkgs/master.2020-09-25.52075a/default.nix {};
-  # gitit = r2020_09_25.haskellPackages.gitit;
   gitit       = pkgs.haskellPackages.gitit;
   gitit_bin   = "${gitit}/bin/gitit";
   gitit_cfg   = import ../pkgs/gitit.cfg.nix { inherit pkgs; };

@@ -1,6 +1,5 @@
 {
   nixpkgs-nixos-26-05-2026-06-26,
-#  nixpkgs-nixos-24-11-2024-12-11,
   bashHeader-2025-10-21,
   myPkgs-2024-12-11,
   nixos-system,
@@ -9,7 +8,6 @@
 
 let
   nixpkgs     = nixpkgs-nixos-26-05-2026-06-26;
-#  nixpkgs     = nixpkgs-nixos-24-11-2024-12-11;
   bashHeader  = bashHeader-2025-10-21;
   myPkgs      = myPkgs-2024-12-11;
 in

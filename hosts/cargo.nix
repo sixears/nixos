@@ -2,15 +2,12 @@
   nixpkgs-nixos-26-05-2026-06-26,
   bashHeader-2025-10-21,
   myPkgs-2026-08-04,
-  # needed for kernel 6.9
-  nixpkgs-nixos-24-05-2024-06-20,
   nixos-system,
   ...
 }:
 
 let
   nixpkgs     = nixpkgs-nixos-26-05-2026-06-26;
-#  nixpkgs     = nixpkgs-nixos-25-05-2025-08-15;
   bashHeader  = bashHeader-2025-10-21;
   myPkgs      = myPkgs-2026-08-04;
 in
@@ -61,25 +58,8 @@ in
             ../filesystems/usb-sda.nix
           ];
           imports = pkgs: [
-
-            ## 6.12 in nixos-24.11 causes lockup at suspend
-#            ../components/kernel-latest.nix
-
-##          wifi fails with 6.9
-##            (import ../components/kernel-6-09.nix
-##              { inherit system; nixpkgs = nixpkgs-nixos-24-05-2024-06-20; })
-
-##            (import ../components/kernel-6-12.nix
-##              { inherit system; nixpkgs = nixpkgs-nixos-24-05-2024-06-20; })
-##            (import ../components/kernel-6-12.nix
-##              { inherit system nixpkgs; })
               ../components/kernel-acpi-debug.nix
 
-##            (import ../components/xserver.nix {
-##              inherit pkgs bash-header my-pkgs;
-##              dvorak=true;
-##            })
-##            ../components/xserver-intel.nix
             ../components/greetd-sway.nix
             ../components/wayland.nix
 
@@ -91,8 +71,6 @@ in
             ../components/local-home-backup.nix
 
             (import ../components/desktop.nix { inherit pkgs my-pkgs; })
-# as of 24.11, default is to use pipewire
-##            ../components/pulseaudio.nix
             ../components/scanning.nix
 ##            ../openvpn/no-autostart.nix
             (import ../pkgs/openvpn.nix { inherit pkgs system; })
@@ -100,8 +78,6 @@ in
             # ../components/private-internet-access.nix
             ../components/nix-serve.nix
             ../dns-server/cloudflare.nix
-#            ../components/zsa.nix
-#            ../components/keyd.nix
 
 # not compiling for now, this is hard to do on a fresh install
 #            ../components/finbar.nix

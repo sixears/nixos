@@ -3,15 +3,10 @@
 #  -) mythtv
 #  -) podcasts
 #  -) gitit
-{ # nixpkgs-nixos-25-05-2025-08-15
-  nixpkgs-nixos-26-05-2026-06-26
-# , bashHeader-2025-08-15
+{ nixpkgs-nixos-26-05-2026-06-26
 , bashHeader-2025-10-21
-# , myPkgs-2025-08-15
 , myPkgs-2026-08-04
 , master-2026-09-16
-, nixpkgs-2020-09-25
-# , nixpkgs-2022-04-22
 , nixos-system
 , ... }:
 
@@ -35,21 +30,11 @@ in
                   import ../lib.nix { plib = nixpkgs.lib; };
                 allowUnfreePredicate =
                   import ../components/unfree-predicate.nix { pkgs = nixpkgs; };
-                r2020-09-25 =
-                  import "${nixpkgs-2020-09-25}" {
-                    inherit system;
-                    config = { inherit allowUnfreePredicate; };
-                  };
                 master-x =
                   import "${master}" {
                     inherit system;
                     config = { inherit allowUnfreePredicate; };
                   };
-##                r2022-04-22 =
-##                  import "${nixpkgs-2022-04-22}" {
-##                    inherit system;
-##                    config = { inherit allowUnfreePredicate; };
-##                  };
               in
                 # import everything from ../overlays/
                 lib.importNixesNoArgs ../overlays
