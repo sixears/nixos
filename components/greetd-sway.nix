@@ -2,7 +2,7 @@
 
 let
   ways     = import ../pkgs/ways.nix { inherit pkgs; };
-  tuigreet = "${pkgs.greetd.tuigreet}/bin/tuigreet";
+  tuigreet = "${pkgs.tuigreet}/bin/tuigreet";
 in
   {
     services.greetd = {

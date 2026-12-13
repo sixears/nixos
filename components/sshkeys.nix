@@ -6,6 +6,10 @@
       hostNames     = [ "adamson" "adamson.sixears.co.uk" "192.168.0.25" ];
       publicKeyFile = ../sshkeys/adamson.pub;
     };
+    allelujah = {
+      hostNames     = [ "allelujah" "allelujah.sixears.co.uk" "192.168.0.14" ];
+      publicKeyFile = ../sshkeys/allelujah.pub;
+    };
     apparatus = {
       hostNames     = [ "apparatus" "apparatus.sixears.co.uk" "192.168.0.23" ];
       publicKeyFile = ../sshkeys/apparatus.pub;

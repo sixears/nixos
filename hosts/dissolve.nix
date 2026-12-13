@@ -1,15 +1,15 @@
 {
-  nixpkgs-nixos-24-11-2025-03-24,
-  bashHeader-2024-12-11,
-  myPkgs-2024-12-11,
+  nixpkgs-nixos-26-05-2026-06-26,
+  bashHeader-2025-10-21,
+  myPkgs-2026-08-04,
   nixos-system,
   ...
 }:
 
 let
-  nixpkgs     = nixpkgs-nixos-24-11-2025-03-24;
-  bashHeader  = bashHeader-2024-12-11;
-  myPkgs      = myPkgs-2024-12-11;
+  nixpkgs     = nixpkgs-nixos-26-05-2026-06-26;
+  bashHeader  = bashHeader-2025-10-21;
+  myPkgs      = myPkgs-2026-08-04;
 in
   nixos-system
     {
@@ -81,6 +81,7 @@ in
             ../users/people/martyn.nix
             ../users/people/xander.nix
             ../users/people/syncthing-martyn.nix
+            ../users/people/syncthing-xander.nix
             ../components/wifi-eduroam-xander.nix
           ];
         });

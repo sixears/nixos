@@ -1,5 +1,5 @@
 {
-  nixpkgs-nixos-25-05-2025-08-15,
+  nixpkgs-nixos-26-05-2026-06-26,
   bashHeader-2025-10-21,
   myPkgs-2025-08-15,
   nixos-system,
@@ -7,7 +7,7 @@
 }:
 
 let
-  nixpkgs     = nixpkgs-nixos-25-05-2025-08-15;
+  nixpkgs     = nixpkgs-nixos-26-05-2026-06-26;
   bashHeader  = bashHeader-2025-10-21;
   myPkgs      = myPkgs-2025-08-15;
 in
@@ -57,6 +57,7 @@ in
                   {
                     device = "/dev/disk/by-path/pci-0000:03:00.3-usb-0:1.4:1.0-scsi-0:0:0:1-part1";
                     options = [ "user" "utf8" "umask=000" "noauto" "exec" "sync" ];
+                    fsType  = "auto";
                   };
               };
           }

@@ -142,7 +142,6 @@ in
 
             ../users/people/martyn.nix
             ../users/people/syncthing-martyn.nix
-            ../users/people/fletch.nix
 
             # ../components/minio.nix
             # (import ../users/system/cam.nix { inherit pkgs hlib hpkgs; })

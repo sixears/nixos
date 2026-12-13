@@ -6,6 +6,8 @@ let
     import ../pkgs/tinydns-oom-killer.nix { inherit pkgs bash-header; };
 in
   {
+    imports = [ ../users/system/dnscache.nix ];
+
     services.tinydns = {
       enable = true;
       data   =

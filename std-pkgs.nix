@@ -93,5 +93,8 @@ in
       xkcdpass
 
       librewolf
+
+      obsidian
+      signal-desktop
     ];
   }

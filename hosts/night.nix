@@ -146,7 +146,6 @@ in
             # ../components/pulseaudio.nix
 
             ../users/people/martyn.nix
-            ../users/people/fletch.nix
             ../users/people/syncthing-martyn.nix
             ../users/people/syncthing-heather.nix
             ../users/people/syncthing-abigail.nix

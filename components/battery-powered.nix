@@ -4,7 +4,7 @@ let
   lowbat    = import ../pkgs/lowbat.nix { inherit pkgs; };
   systemctl = "${pkgs.systemd}/bin/systemctl";
   grep      = "${pkgs.gnugrep}/bin/grep";
-  lid       = "/proc/acpi/button/lid/LID/state";
+  lid       = "/proc/acpi/button/lid/LID*/state";
   open      = "echo lid open";
   closed    = "echo lid closed";
   lidcheck  = "${grep} -iq closed$ ${lid}";

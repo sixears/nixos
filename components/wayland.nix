@@ -1,5 +1,10 @@
 { pkgs, bash-header, my-pkgs, dvorak ? false, ... }:
 
-{
-  programs.sway.enable = true;
-}
+let
+  display-scale = import ../pkgs/display-scale.nix { inherit pkgs; };
+in
+  {
+    programs.sway.enable = true;
+
+    environment.systemPackages = [ display-scale ];
+  }

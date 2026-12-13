@@ -2,6 +2,15 @@
 
 set -eu -o pipefail
 
-nixos-rebuild --verbose --flake ~+/#"$1" --use-remote-sudo switch --target-host "$1"
+user="$(/run/current-system/sw/bin/id --user --name)"
+
+echo '+-----------------------------------------------------------+'
+echo '|                                                           |'
+echo '| *** provide YOUR password, not the root password here *** |'
+echo '|                                                           |'
+echo '+-----------------------------------------------------------+'
+
+nixos-rebuild --verbose --flake ~+/#"$1" --ask-sudo-password switch --target-host "$1" # --use-remote-sudo
+echo "sleeping..."; sleep 1 # «sadness»
 echo "setting wifi passwords..."
 ssh -t "$1" -- /run/wrappers/bin/sudo -- /run/current-system/sw/bin/wifi-pw-write /root/wifi-pw.txt

@@ -106,7 +106,7 @@ setup() {
                    ipv4.dns-options edns0
                  )
   go 20 nmcli connection modify "$ssid" "''${mod_args[@]}"
-  $no_up || go 23 nmcli connection up "$name"
+  $no_up || go 23 nmcli connection up "$ssid"
 }
 
 # ------------------------------------------------------------------------------

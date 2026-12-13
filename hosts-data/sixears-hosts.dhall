@@ -187,6 +187,20 @@
             , comments = [ "Serial Number: PF-51382V", "Type Number: 21KC-CTO1WW" ] : List Text
             }
 
+          , { fqdn = "allelujah.sixears.co.uk."
+            , ipv4 = "192.168.0.14"
+            , desc = "Framework Laptop 13 Intel Core Ultra Series 1 Ethernet"
+            , mac= Some "9c:bf:0d:01:51:10"
+            , comments = [ ] : List Text
+            }
+
+          , { fqdn = "allelujah-wl.sixears.co.uk."
+            , ipv4 = "192.168.0.14"
+            , desc = "Framework Laptop 13 Intel Core Ultra Series 1 Wireless"
+            , mac= Some "e0:d5:d4:4d:d4:15"
+            , comments = [ ] : List Text
+            }
+
             -- Phones ----------------------------------------------------------
 
           , { fqdn = "backslider.sixears.co.uk."
@@ -233,28 +247,28 @@
 
           , { fqdn = "church.sixears.co.uk."
             , ipv4 = "192.168.0.51"
-            , desc = "OnePlus Nord 2T 5G / 12GB / 256GB / Grey Shadow (Ax) / S/N 8P6LMJHQIBPBR4BI / IMEI 860439060378378 / IMEI 860439060378360"
+            , desc = "OnePlus Nord 2T 5G (Ax) / 12GB / 256GB / Grey Shadow (Ax) / S/N 8P6LMJHQIBPBR4BI / IMEI 860439060378378 / IMEI 860439060378360"
             , mac= Some "48:74:12:91:75:a1"
             , comments = [] : List Text
             }
 
           , { fqdn = "healed.sixears.co.uk."
             , ipv4 = "192.168.0.52"
-            , desc = "OnePlus Nord 2 5G / 12GB / 256GB / Grey Sierra (Hx) / S/N YLMBE6DUYD8DWOC6 / IMEI 867192050336350 / IMEI 867192050336343"
+            , desc = "OnePlus Nord 2 5G (Hx) / 12GB / 256GB / Grey Sierra (Hx) / S/N YLMBE6DUYD8DWOC6 / IMEI 867192050336350 / IMEI 867192050336343"
             , mac= Some "d0:49:7c:38:9e:47"
             , comments = [] : List Text
             }
 
           , { fqdn = "noisy.sixears.co.uk."
             , ipv4 = "192.168.0.53"
-            , desc = "OnePlus Nord CE 5G / 8GB / 128GB / Blue Void (JJ) / S/N fa111498 / IMEI 866673054132417 / IMEI 866673054132409"
+            , desc = "OnePlus Nord CE 5G (JJ) / 8GB / 128GB / Blue Void (JJ) / S/N fa111498 / IMEI 866673054132417 / IMEI 866673054132409"
             , mac= Some "ac:d6:18:d3:71:0d"
             , comments = [] : List Text
             }
 
           , { fqdn = "bukka.sixears.co.uk."
             , ipv4 = "192.168.0.54"
-            , desc = "OnePlus Nord 3 5G / 16GB / 256GB / Tempest Grey (Xax) / S/N 4XD64PJFZTY95DLB / IMEI 86232062155057 / IMEI 86232062155040"
+            , desc = "OnePlus Nord 3 5G (Xax) / 16GB / 256GB / Tempest Grey (Xax) / S/N 4XD64PJFZTY95DLB / IMEI 86232062155057 / IMEI 86232062155040"
             , mac= Some "2c:a7:ef:8e:18:f9"
             , comments = [] : List Text
             }
